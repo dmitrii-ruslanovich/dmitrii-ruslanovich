@@ -25,4 +25,4 @@ My name is Dmitrii. I specialize in Python software development. Primarily work 
 
 ## Contacts
 
-[![Telegram](https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white)](https://t.me/cucumber_coo1)
+[![Telegram](https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white)](https://t.me/dmitrii_ruslanovich)
