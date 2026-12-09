@@ -1,14 +1,16 @@
-## Hello and welcome to my profile! 👋
+## Hello!
 
-My name is Dmitrii. I specialize in Python software development. Primarily work with Django and have some expertise in aiohttp & FastAPI. 
+My name is Dmitrii. I specialize in software development, primarily in Python.
 
 ---
 
 ## My stack:
 
-- Django + DRF + Django ORM + Django Admin + Django Unfold
+- Django + DRF + Django Ninja + Django ORM + Django Admin + Django Unfold
 - FastAPI/aiohttp + SQLAlchemy + FastAdmin
-- Celery
+- Celery, RabbitMQ
+- PostgreSQL, MySQL, Redis
+- Grafana, Prometheus
 
 ---
 
