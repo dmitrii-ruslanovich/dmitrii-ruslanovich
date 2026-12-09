@@ -12,17 +12,6 @@ My name is Dmitrii. I specialize in Python software development. Primarily work 
 
 ---
 
-## My stats
-[![Codewarrior Profile Badges](https://www.codewars.com/users/makeyouswag/badges/large)](https://www.codewars.com/users/makeyouswag)
-
-<div>
-<a href="https://github-readme-stats.vercel.app/api/top-langs/?username=makeyouswag&layout=compact">
-  <img height="130" src="https://github-readme-stats.vercel.app/api/top-langs/?username=makeyouswag&layout=compact" />
-</a>
-</div>
-
----
-
 ## Contacts
 
 [![Telegram](https://img.shields.io/badge/Telegram-blue?logo=telegram&logoColor=white)](https://t.me/dmitrii_ruslanovich)
